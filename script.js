@@ -1,5 +1,5 @@
 const URL_SCRIPT =
-"https://script.google.com/macros/s/AKfycbxKFTt7Cdkyf7XxOvj5jZIV5jZy8ZpFXs9_WSIluWtDA45UygZUKkPo9KcS3I-jAWV0/exec";
+"https://script.google.com/macros/s/AKfycbz3o4b5Ygv17BeZrwWkaZUv-6WZtQ1XgCEo6WPg3Tx8EXG8Bku_-cbX_7p9HXtux_lT/exec";
 // ============================
 // PARTIDOS DEL MUNDIAL
 // ============================
